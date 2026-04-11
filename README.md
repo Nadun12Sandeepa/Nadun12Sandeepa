@@ -121,7 +121,7 @@
 
 ---
 
-# 📄 Resume
+# 📄 Portfolio Link
 👉 https://nadun12sandeepa.github.io/ 
 
 ---
