@@ -122,7 +122,7 @@
 ---
 
 # 📄 Resume
-👉 Add your CV link here  
+👉 https://nadun12sandeepa.github.io/ 
 
 ---
 
